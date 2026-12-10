@@ -169,6 +169,10 @@ footer{text-align:center;padding:30px;border-top:1px solid rgba(255,255,255,.06)
         <div class="win"><div class="win-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="win-title">Statuts</span></div><div class="win-body" style="align-items:flex-start;gap:10px"><div style="display:flex;gap:8px;flex-wrap:wrap"><span class="chip">Prévue</span><span class="chip">Réalisée</span><span class="chip">Annulée</span></div><div class="muted">Les statuts suivent l'avancement.</div></div></div>
       </div>
 
+      <div class="screen" data-i="3b">
+        <div class="win"><div class="win-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="win-title">Mode groupe</span></div><div class="win-body" style="gap:12px"><div class="row"><div class="field"><span class="lbl">Séance de groupe</span>☑ Plusieurs participants, même créneau</div><div class="field"><span class="lbl">Nombre max de participants</span><span class="mono">10</span></div></div><div class="muted">Le créneau se ferme automatiquement une fois complet.</div></div></div>
+      </div>
+
       <div class="screen" data-i="3">
         <div class="win"><div class="win-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="win-title">Enregistré</span></div><div class="win-body" style="gap:14px"><div class="status"><span class="big">Types de séance</span> <span class="pill cur" id="st-pill" data-pending="Enregistrement…" data-done="✓ Enregistrés">Enregistrement…</span></div><div class="bar"><i id="st-bar" style="width:8%"></i></div><div class="muted">Vos types colorés apparaissent dans l'agenda.</div></div></div>
       </div>
@@ -218,8 +222,14 @@ const steps = [
     "ec": "Liste des statuts."
   },
   {
+    "titre": "Ouvrir aux séances de groupe",
+    "legende": "Étape 4 - Mode groupe",
+    "vo": "Cochez Séance de groupe pour accepter plusieurs participants sur le même créneau, et fixez le nombre de places. En réservation en ligne, le créneau se ferme tout seul une fois complet.",
+    "ec": "Case Séance de groupe + Nombre max de participants."
+  },
+  {
     "titre": "Enregistrer",
-    "legende": "Étape 4 - Agenda",
+    "legende": "Étape 5 - Agenda",
     "vo": "Enregistrez : vos types colorés structurent l'agenda.",
     "ec": "Types enregistrés."
   }
