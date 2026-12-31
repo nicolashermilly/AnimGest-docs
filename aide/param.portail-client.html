@@ -3,6 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#06B6D4">
+<link rel="icon" type="image/svg+xml" href="/brand/animgest-icon.svg">
+<link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/brand/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/brand/favicon-180.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/brand/favicon-512.png">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <meta name="generator" content="S154_AIDE_A3_GENERATEUR_V1">
 <title>Portail client -- Aide AnimGest</title>
@@ -14,6 +21,8 @@
 <meta property="og:title" content="Portail client">
 <meta property="og:description" content="L&#39;écran Portail Client gère l&#39;espace en ligne de vos clients . Il a deux onglets, et deux seulement : Accès clients , où vous créez et suivez les accès, et N...">
 <meta property="og:url" content="https://animgest-docs.no-sages-editor.com/aide/param.portail-client.html">
+<meta property="og:image" content="https://animgest-docs.no-sages-editor.com/brand/og-animgest.png">
+<meta name="twitter:image" content="https://animgest-docs.no-sages-editor.com/brand/og-animgest.png">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Portail client">
 <meta name="twitter:description" content="L&#39;écran Portail Client gère l&#39;espace en ligne de vos clients . Il a deux onglets, et deux seulement : Accès clients , où vous créez et suivez les accès, et N...">
@@ -30,9 +39,9 @@
 <p class="chapo">Créer les accès à l&#39;espace client, suivre les connexions, et personnaliser les emails automatiques. Un accès se désactive, il ne se révoque ni ne se renouvelle. <span class="badge">En cours de mise à jour</span></p>
 <div class="enbref"><p>L&#39;écran Portail Client gère <strong>l&#39;espace en ligne de vos clients</strong>. Il a <strong>deux onglets, et deux seulement</strong> : <strong>Accès clients</strong>, où vous créez et suivez les accès, et <strong>Notifications</strong>, où vous réglez les emails automatiques qui préviennent le client qu&#39;un document l&#39;attend.</p></div>
 <h2>Créer un accès</h2>
-<p>Le bloc <strong>Nouvel accès portail</strong> demande :</p>
-<ol><li>Le <strong>client</strong>. C&#39;est le seul champ obligatoire.</li><li>Une <strong>expiration</strong>, optionnelle. Laissée vide, l&#39;accès ne se périme pas.</li></ol>
-<p>Une fois l&#39;accès créé, vous pouvez <strong>copier le lien du portail</strong> ou cliquer <strong>Envoyer le lien par email</strong>.</p>
+<p>Dans l&#39;onglet <strong>Accès clients</strong>, le bouton <strong>Créer un accès</strong> ouvre le bloc <strong>Nouvel accès portail</strong>, qui demande :</p>
+<ol><li>Le <strong>client</strong>. C&#39;est le seul champ obligatoire.</li><li>Son <strong>email</strong>. Il se pré-remplit depuis la fiche du client (la mention <em>(depuis la fiche)</em> le signale) ; vérifiez-le ou complétez-le, car c&#39;est l&#39;adresse qui recevra le lien.</li><li>Une <strong>expiration</strong>, optionnelle. Laissée vide, l&#39;accès ne se périme pas.</li></ol>
+<p>Validez avec <strong>Créer</strong>. Une fois l&#39;accès créé, vous pouvez <strong>Copier le lien portail</strong> ou cliquer <strong>Envoyer le lien par email</strong>.</p>
 <p><strong>Ce point mérite attention : la date d&#39;expiration se fixe à la création.</strong> Il n&#39;y a pas de bouton pour prolonger un accès existant. Un accès expiré ne se renouvelle pas, il se recrée.</p>
 <h2>Suivre les accès</h2>
 <p>Trois compteurs en tête : <strong>Accès créés</strong>, <strong>Actifs</strong>, <strong>Désactivés</strong>. La liste donne pour chaque accès le <strong>client</strong>, son <strong>email</strong>, son <strong>statut</strong>, sa <strong>dernière connexion</strong> et son nombre de <strong>connexions</strong>.</p>
@@ -43,6 +52,10 @@
 <h2>Bon à savoir</h2>
 <p>Le compteur de <strong>connexions</strong> et la <strong>dernière connexion</strong> répondent à une question fréquente : le client a-t-il seulement ouvert son espace ? Regardez cette colonne avant de relancer. En revanche, l&#39;écran ne dit <strong>pas</strong> quelles pages il a consultées : cette information n&#39;est pas suivie.</p>
 <p>Les emails du portail partent par votre configuration SMTP. Si aucun ne parvient à vos clients, c&#39;est cet écran-là qu&#39;il faut vérifier, pas celui-ci.</p>
+<h2>Questions fréquentes</h2>
+<p><strong>Comment envoyer à un client son lien d&#39;accès au portail ?</strong> Allez dans <strong>Paramètres &gt; Portail Client</strong>, onglet <strong>Accès clients</strong>. Cliquez <strong>Créer un accès</strong>, choisissez le <strong>client</strong>, vérifiez son <strong>email</strong>, puis <strong>Créer</strong> : son lien personnel est généré. Sur sa ligne, <strong>Envoyer le lien par email</strong> l&#39;adresse l&#39;envoie directement, ou <strong>Copier le lien portail</strong> vous le met de côté pour le transmettre vous-même. Le lien a la forme <code>https://votre-espace/client/&lt;jeton&gt;</code>.</p>
+<p><strong>Un client affiche 0 connexion, est-ce normal ?</strong> Oui, tant qu&#39;il n&#39;a pas ouvert son lien. Les colonnes <strong>Dernière connexion</strong> et <strong>Connexions</strong> ne bougent qu&#39;à sa première ouverture ; un 0 veut seulement dire qu&#39;il n&#39;est pas encore entré, pas que l&#39;envoi a échoué.</p>
+<p><strong>Un client peut-il voir l&#39;espace d&#39;un autre ?</strong> Non. Chaque accès repose sur un <strong>jeton unique</strong> par client (<code>/client/&lt;jeton&gt;</code>) ; chacun n&#39;atteint que son propre espace, jamais celui d&#39;un autre.</p>
 <figure class="aide-capture"><img src="_captures/param.portail-client/01.png" alt="Capture 1 - Portail client"><figcaption>Capture 1<span class="aide-demo">Les valeurs visibles illustrent la présentation de l&#39;écran, pas l&#39;état réel de vos données.</span></figcaption></figure>
 <h2>&Agrave; lire avant</h2><a class="carte" href="param.hub.html"><b>Paramètres</b> <span>Le point d&#39;entrée de la configuration de votre espace, en cinq familles : identité et présentation, métier et activité, comptabilité et paiements, interfaces et communications, administration.</span></a>
 <h2>Sujets voisins</h2><a class="carte" href="param.interfaces-api.html"><b>Interfaces et API</b> <span>Le raccordement aux services extérieurs : Eliot, signature, facturation électronique, paiement, SMS, WhatsApp et liens externes. Depuis S158, Eliot n&#39;y demande plus de clé : il y affiche votre consommation.</span></a>
